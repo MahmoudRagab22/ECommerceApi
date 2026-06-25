@@ -1,0 +1,886 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{17F99BF9-7DFE-F3DF-8AF8-E1F96903B5E4}|ECommerce.Domain\\ECommerce.Domain.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.domain\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17F99BF9-7DFE-F3DF-8AF8-E1F96903B5E4}|ECommerce.Domain\\ECommerce.Domain.csproj|solutionrelative:ecommerce.domain\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDF54363-D8A2-063C-640B-58263ED5DA4C}|ECommerce.Infrustructure\\ECommerce.Infrustructure.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.infrustructure\\persistance\\data\\ecommercedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDF54363-D8A2-063C-640B-58263ED5DA4C}|ECommerce.Infrustructure\\ECommerce.Infrustructure.csproj|solutionrelative:ecommerce.infrustructure\\persistance\\data\\ecommercedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDF54363-D8A2-063C-640B-58263ED5DA4C}|ECommerce.Infrustructure\\ECommerce.Infrustructure.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.infrustructure\\repositoryimplementation\\paymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDF54363-D8A2-063C-640B-58263ED5DA4C}|ECommerce.Infrustructure\\ECommerce.Infrustructure.csproj|solutionrelative:ecommerce.infrustructure\\repositoryimplementation\\paymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.application\\mappings\\automapperprofiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|solutionrelative:ecommerce.application\\mappings\\automapperprofiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.application\\dtos\\category\\createcategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|solutionrelative:ecommerce.application\\dtos\\category\\createcategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F57E33FB-CDB3-6F39-453C-B2F68A5DC768}|ECommerce.API\\ECommerce.Api.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.api\\controllers\\v1\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F57E33FB-CDB3-6F39-453C-B2F68A5DC768}|ECommerce.API\\ECommerce.Api.csproj|solutionrelative:ecommerce.api\\controllers\\v1\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F57E33FB-CDB3-6F39-453C-B2F68A5DC768}|ECommerce.API\\ECommerce.Api.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.api\\filters\\fluentvalidationfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F57E33FB-CDB3-6F39-453C-B2F68A5DC768}|ECommerce.API\\ECommerce.Api.csproj|solutionrelative:ecommerce.api\\filters\\fluentvalidationfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F57E33FB-CDB3-6F39-453C-B2F68A5DC768}|ECommerce.API\\ECommerce.Api.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F57E33FB-CDB3-6F39-453C-B2F68A5DC768}|ECommerce.API\\ECommerce.Api.csproj|solutionrelative:ecommerce.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F57E33FB-CDB3-6F39-453C-B2F68A5DC768}|ECommerce.API\\ECommerce.Api.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.api\\ecommerce.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F57E33FB-CDB3-6F39-453C-B2F68A5DC768}|ECommerce.API\\ECommerce.Api.csproj|solutionrelative:ecommerce.api\\ecommerce.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F57E33FB-CDB3-6F39-453C-B2F68A5DC768}|ECommerce.API\\ECommerce.Api.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.api\\controllers\\versioncontrollerbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F57E33FB-CDB3-6F39-453C-B2F68A5DC768}|ECommerce.API\\ECommerce.Api.csproj|solutionrelative:ecommerce.api\\controllers\\versioncontrollerbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17F99BF9-7DFE-F3DF-8AF8-E1F96903B5E4}|ECommerce.Domain\\ECommerce.Domain.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.domain\\entities\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17F99BF9-7DFE-F3DF-8AF8-E1F96903B5E4}|ECommerce.Domain\\ECommerce.Domain.csproj|solutionrelative:ecommerce.domain\\entities\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDF54363-D8A2-063C-640B-58263ED5DA4C}|ECommerce.Infrustructure\\ECommerce.Infrustructure.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.infrustructure\\serviceimplementations\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDF54363-D8A2-063C-640B-58263ED5DA4C}|ECommerce.Infrustructure\\ECommerce.Infrustructure.csproj|solutionrelative:ecommerce.infrustructure\\serviceimplementations\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDF54363-D8A2-063C-640B-58263ED5DA4C}|ECommerce.Infrustructure\\ECommerce.Infrustructure.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.infrustructure\\persistance\\seeding\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDF54363-D8A2-063C-640B-58263ED5DA4C}|ECommerce.Infrustructure\\ECommerce.Infrustructure.csproj|solutionrelative:ecommerce.infrustructure\\persistance\\seeding\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17F99BF9-7DFE-F3DF-8AF8-E1F96903B5E4}|ECommerce.Domain\\ECommerce.Domain.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.domain\\entities\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17F99BF9-7DFE-F3DF-8AF8-E1F96903B5E4}|ECommerce.Domain\\ECommerce.Domain.csproj|solutionrelative:ecommerce.domain\\entities\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDF54363-D8A2-063C-640B-58263ED5DA4C}|ECommerce.Infrustructure\\ECommerce.Infrustructure.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.infrustructure\\persistance\\configurations\\applicationuserconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDF54363-D8A2-063C-640B-58263ED5DA4C}|ECommerce.Infrustructure\\ECommerce.Infrustructure.csproj|solutionrelative:ecommerce.infrustructure\\persistance\\configurations\\applicationuserconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.application\\validators\\auth\\loginvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|solutionrelative:ecommerce.application\\validators\\auth\\loginvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.application\\validators\\auth\\registervalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|solutionrelative:ecommerce.application\\validators\\auth\\registervalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.application\\validators\\auth\\addroletouservalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|solutionrelative:ecommerce.application\\validators\\auth\\addroletouservalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.application\\serviceinterfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|solutionrelative:ecommerce.application\\serviceinterfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.application\\dtos\\auth\\addusertorolerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|solutionrelative:ecommerce.application\\dtos\\auth\\addusertorolerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.application\\dtos\\auth\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|solutionrelative:ecommerce.application\\dtos\\auth\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.application\\dtos\\auth\\revoketoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|solutionrelative:ecommerce.application\\dtos\\auth\\revoketoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.application\\dtos\\auth\\userregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|solutionrelative:ecommerce.application\\dtos\\auth\\userregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.application\\dtos\\auth\\userlogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|solutionrelative:ecommerce.application\\dtos\\auth\\userlogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.application\\ecommerce.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|solutionrelative:ecommerce.application\\ecommerce.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC171E5D-DA1D-E380-A9EB-79FBBAC259F9}|ECommerce.Shared\\ECommerce.Shared.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.shared\\helpers\\jwtoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC171E5D-DA1D-E380-A9EB-79FBBAC259F9}|ECommerce.Shared\\ECommerce.Shared.csproj|solutionrelative:ecommerce.shared\\helpers\\jwtoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDF54363-D8A2-063C-640B-58263ED5DA4C}|ECommerce.Infrustructure\\ECommerce.Infrustructure.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.infrustructure\\persistance\\configurations\\productconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDF54363-D8A2-063C-640B-58263ED5DA4C}|ECommerce.Infrustructure\\ECommerce.Infrustructure.csproj|solutionrelative:ecommerce.infrustructure\\persistance\\configurations\\productconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F57E33FB-CDB3-6F39-453C-B2F68A5DC768}|ECommerce.API\\ECommerce.Api.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F57E33FB-CDB3-6F39-453C-B2F68A5DC768}|ECommerce.API\\ECommerce.Api.csproj|solutionrelative:ecommerce.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDF54363-D8A2-063C-640B-58263ED5DA4C}|ECommerce.Infrustructure\\ECommerce.Infrustructure.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.infrustructure\\serviceimplementations\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDF54363-D8A2-063C-640B-58263ED5DA4C}|ECommerce.Infrustructure\\ECommerce.Infrustructure.csproj|solutionrelative:ecommerce.infrustructure\\serviceimplementations\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F57E33FB-CDB3-6F39-453C-B2F68A5DC768}|ECommerce.API\\ECommerce.Api.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.api\\middlewares\\globalexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F57E33FB-CDB3-6F39-453C-B2F68A5DC768}|ECommerce.API\\ECommerce.Api.csproj|solutionrelative:ecommerce.api\\middlewares\\globalexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC171E5D-DA1D-E380-A9EB-79FBBAC259F9}|ECommerce.Shared\\ECommerce.Shared.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.shared\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC171E5D-DA1D-E380-A9EB-79FBBAC259F9}|ECommerce.Shared\\ECommerce.Shared.csproj|solutionrelative:ecommerce.shared\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC171E5D-DA1D-E380-A9EB-79FBBAC259F9}|ECommerce.Shared\\ECommerce.Shared.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.shared\\exceptions\\forbiddenexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC171E5D-DA1D-E380-A9EB-79FBBAC259F9}|ECommerce.Shared\\ECommerce.Shared.csproj|solutionrelative:ecommerce.shared\\exceptions\\forbiddenexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC171E5D-DA1D-E380-A9EB-79FBBAC259F9}|ECommerce.Shared\\ECommerce.Shared.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.shared\\exceptions\\unauthorizedexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC171E5D-DA1D-E380-A9EB-79FBBAC259F9}|ECommerce.Shared\\ECommerce.Shared.csproj|solutionrelative:ecommerce.shared\\exceptions\\unauthorizedexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC171E5D-DA1D-E380-A9EB-79FBBAC259F9}|ECommerce.Shared\\ECommerce.Shared.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.shared\\exceptions\\badrequestexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC171E5D-DA1D-E380-A9EB-79FBBAC259F9}|ECommerce.Shared\\ECommerce.Shared.csproj|solutionrelative:ecommerce.shared\\exceptions\\badrequestexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDF54363-D8A2-063C-640B-58263ED5DA4C}|ECommerce.Infrustructure\\ECommerce.Infrustructure.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.infrustructure\\repositoryimplementation\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDF54363-D8A2-063C-640B-58263ED5DA4C}|ECommerce.Infrustructure\\ECommerce.Infrustructure.csproj|solutionrelative:ecommerce.infrustructure\\repositoryimplementation\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDF54363-D8A2-063C-640B-58263ED5DA4C}|ECommerce.Infrustructure\\ECommerce.Infrustructure.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.infrustructure\\repositoryimplementation\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDF54363-D8A2-063C-640B-58263ED5DA4C}|ECommerce.Infrustructure\\ECommerce.Infrustructure.csproj|solutionrelative:ecommerce.infrustructure\\repositoryimplementation\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.application\\validators\\product\\createproductvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|solutionrelative:ecommerce.application\\validators\\product\\createproductvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.application\\validators\\category\\createcategoryvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|solutionrelative:ecommerce.application\\validators\\category\\createcategoryvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.application\\validators\\category\\updatecategoryvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|solutionrelative:ecommerce.application\\validators\\category\\updatecategoryvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F57E33FB-CDB3-6F39-453C-B2F68A5DC768}|ECommerce.API\\ECommerce.Api.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.api\\controllers\\v1\\cartscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F57E33FB-CDB3-6F39-453C-B2F68A5DC768}|ECommerce.API\\ECommerce.Api.csproj|solutionrelative:ecommerce.api\\controllers\\v1\\cartscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F57E33FB-CDB3-6F39-453C-B2F68A5DC768}|ECommerce.API\\ECommerce.Api.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.api\\controllers\\v1\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F57E33FB-CDB3-6F39-453C-B2F68A5DC768}|ECommerce.API\\ECommerce.Api.csproj|solutionrelative:ecommerce.api\\controllers\\v1\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDF54363-D8A2-063C-640B-58263ED5DA4C}|ECommerce.Infrustructure\\ECommerce.Infrustructure.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.infrustructure\\serviceimplementations\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDF54363-D8A2-063C-640B-58263ED5DA4C}|ECommerce.Infrustructure\\ECommerce.Infrustructure.csproj|solutionrelative:ecommerce.infrustructure\\serviceimplementations\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDF54363-D8A2-063C-640B-58263ED5DA4C}|ECommerce.Infrustructure\\ECommerce.Infrustructure.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.infrustructure\\repositoryimplementation\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDF54363-D8A2-063C-640B-58263ED5DA4C}|ECommerce.Infrustructure\\ECommerce.Infrustructure.csproj|solutionrelative:ecommerce.infrustructure\\repositoryimplementation\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.application\\repositoryinterfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|solutionrelative:ecommerce.application\\repositoryinterfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.application\\repositoryinterfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|solutionrelative:ecommerce.application\\repositoryinterfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.application\\repositoryinterfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|solutionrelative:ecommerce.application\\repositoryinterfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.application\\dtos\\category\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|solutionrelative:ecommerce.application\\dtos\\category\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDF54363-D8A2-063C-640B-58263ED5DA4C}|ECommerce.Infrustructure\\ECommerce.Infrustructure.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.infrustructure\\repositoryimplementation\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDF54363-D8A2-063C-640B-58263ED5DA4C}|ECommerce.Infrustructure\\ECommerce.Infrustructure.csproj|solutionrelative:ecommerce.infrustructure\\repositoryimplementation\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.application\\repositoryinterfaces\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|solutionrelative:ecommerce.application\\repositoryinterfaces\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.application\\serviceinterfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|solutionrelative:ecommerce.application\\serviceinterfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDF54363-D8A2-063C-640B-58263ED5DA4C}|ECommerce.Infrustructure\\ECommerce.Infrustructure.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.infrustructure\\persistance\\configurations\\categoryconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDF54363-D8A2-063C-640B-58263ED5DA4C}|ECommerce.Infrustructure\\ECommerce.Infrustructure.csproj|solutionrelative:ecommerce.infrustructure\\persistance\\configurations\\categoryconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|c:\\users\\mahmoud ragab\\desktop\\ecommerce web api\\ecommerce.application\\dtos\\category\\updatecategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD4C1BBB-E0EB-4FDD-E1E3-C842D826F36B}|ECommerce.Application\\ECommerce.Application.csproj|solutionrelative:ecommerce.application\\dtos\\category\\updatecategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Domain\\Entities\\Category.cs",
+              "RelativeDocumentMoniker": "ECommerce.Domain\\Entities\\Category.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Domain\\Entities\\Category.cs",
+              "RelativeToolTip": "ECommerce.Domain\\Entities\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T11:23:39.809Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.API\\Controllers\\V1\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "ECommerce.API\\Controllers\\V1\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.API\\Controllers\\V1\\CategoriesController.cs",
+              "RelativeToolTip": "ECommerce.API\\Controllers\\V1\\CategoriesController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T11:23:13.602Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ICategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\ServiceInterfaces\\ICategoryService.cs",
+              "RelativeDocumentMoniker": "ECommerce.Application\\ServiceInterfaces\\ICategoryService.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\ServiceInterfaces\\ICategoryService.cs",
+              "RelativeToolTip": "ECommerce.Application\\ServiceInterfaces\\ICategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T11:24:18.116Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Infrustructure\\ServiceImplementations\\CategoryService.cs",
+              "RelativeDocumentMoniker": "ECommerce.Infrustructure\\ServiceImplementations\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Infrustructure\\ServiceImplementations\\CategoryService.cs",
+              "RelativeToolTip": "ECommerce.Infrustructure\\ServiceImplementations\\CategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T11:24:00.671Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ICategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\RepositoryInterfaces\\ICategoryRepository.cs",
+              "RelativeDocumentMoniker": "ECommerce.Application\\RepositoryInterfaces\\ICategoryRepository.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\RepositoryInterfaces\\ICategoryRepository.cs",
+              "RelativeToolTip": "ECommerce.Application\\RepositoryInterfaces\\ICategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T11:10:59.387Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Infrustructure\\RepositoryImplementation\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "ECommerce.Infrustructure\\RepositoryImplementation\\CategoryRepository.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Infrustructure\\RepositoryImplementation\\CategoryRepository.cs",
+              "RelativeToolTip": "ECommerce.Infrustructure\\RepositoryImplementation\\CategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T11:23:56.482Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CreateCategoryDto.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\DTOs\\Category\\CreateCategoryDto.cs",
+              "RelativeDocumentMoniker": "ECommerce.Application\\DTOs\\Category\\CreateCategoryDto.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\DTOs\\Category\\CreateCategoryDto.cs",
+              "RelativeToolTip": "ECommerce.Application\\DTOs\\Category\\CreateCategoryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T11:23:22.275Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "UpdateCategoryDto.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\DTOs\\Category\\UpdateCategoryDto.cs",
+              "RelativeDocumentMoniker": "ECommerce.Application\\DTOs\\Category\\UpdateCategoryDto.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\DTOs\\Category\\UpdateCategoryDto.cs",
+              "RelativeToolTip": "ECommerce.Application\\DTOs\\Category\\UpdateCategoryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T11:23:23.256Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "CategoryDto.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\DTOs\\Category\\CategoryDto.cs",
+              "RelativeDocumentMoniker": "ECommerce.Application\\DTOs\\Category\\CategoryDto.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\DTOs\\Category\\CategoryDto.cs",
+              "RelativeToolTip": "ECommerce.Application\\DTOs\\Category\\CategoryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T11:23:21.26Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "CategoryConfig.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Infrustructure\\Persistance\\Configurations\\CategoryConfig.cs",
+              "RelativeDocumentMoniker": "ECommerce.Infrustructure\\Persistance\\Configurations\\CategoryConfig.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Infrustructure\\Persistance\\Configurations\\CategoryConfig.cs",
+              "RelativeToolTip": "ECommerce.Infrustructure\\Persistance\\Configurations\\CategoryConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T11:23:48.297Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "CreateCategoryValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\Validators\\Category\\CreateCategoryValidator.cs",
+              "RelativeDocumentMoniker": "ECommerce.Application\\Validators\\Category\\CreateCategoryValidator.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\Validators\\Category\\CreateCategoryValidator.cs",
+              "RelativeToolTip": "ECommerce.Application\\Validators\\Category\\CreateCategoryValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T11:23:34.902Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "UpdateCategoryValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\Validators\\Category\\UpdateCategoryValidator.cs",
+              "RelativeDocumentMoniker": "ECommerce.Application\\Validators\\Category\\UpdateCategoryValidator.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\Validators\\Category\\UpdateCategoryValidator.cs",
+              "RelativeToolTip": "ECommerce.Application\\Validators\\Category\\UpdateCategoryValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T11:23:35.997Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "VersionControllerBase.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.API\\Controllers\\VersionControllerBase.cs",
+              "RelativeDocumentMoniker": "ECommerce.API\\Controllers\\VersionControllerBase.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.API\\Controllers\\VersionControllerBase.cs",
+              "RelativeToolTip": "ECommerce.API\\Controllers\\VersionControllerBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T10:45:03.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RefreshToken.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Domain\\Entities\\RefreshToken.cs",
+              "RelativeDocumentMoniker": "ECommerce.Domain\\Entities\\RefreshToken.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Domain\\Entities\\RefreshToken.cs",
+              "RelativeToolTip": "ECommerce.Domain\\Entities\\RefreshToken.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T10:28:24.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LoginValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\Validators\\Auth\\LoginValidator.cs",
+              "RelativeDocumentMoniker": "ECommerce.Application\\Validators\\Auth\\LoginValidator.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\Validators\\Auth\\LoginValidator.cs",
+              "RelativeToolTip": "ECommerce.Application\\Validators\\Auth\\LoginValidator.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAABcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T10:18:56.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RegisterValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\Validators\\Auth\\RegisterValidator.cs",
+              "RelativeDocumentMoniker": "ECommerce.Application\\Validators\\Auth\\RegisterValidator.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\Validators\\Auth\\RegisterValidator.cs",
+              "RelativeToolTip": "ECommerce.Application\\Validators\\Auth\\RegisterValidator.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAAC8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T10:15:26.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AddRoleToUserValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\Validators\\Auth\\AddRoleToUserValidator.cs",
+              "RelativeDocumentMoniker": "ECommerce.Application\\Validators\\Auth\\AddRoleToUserValidator.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\Validators\\Auth\\AddRoleToUserValidator.cs",
+              "RelativeToolTip": "ECommerce.Application\\Validators\\Auth\\AddRoleToUserValidator.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T10:14:30.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "JwtOptions.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Shared\\Helpers\\JwtOptions.cs",
+              "RelativeDocumentMoniker": "ECommerce.Shared\\Helpers\\JwtOptions.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Shared\\Helpers\\JwtOptions.cs",
+              "RelativeToolTip": "ECommerce.Shared\\Helpers\\JwtOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T09:51:33.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.API\\Controllers\\V1\\AuthController.cs",
+              "RelativeDocumentMoniker": "ECommerce.API\\Controllers\\V1\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.API\\Controllers\\V1\\AuthController.cs",
+              "RelativeToolTip": "ECommerce.API\\Controllers\\V1\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T16:06:02.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AddUserToRoleRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\DTOs\\Auth\\AddUserToRoleRequest.cs",
+              "RelativeDocumentMoniker": "ECommerce.Application\\DTOs\\Auth\\AddUserToRoleRequest.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\DTOs\\Auth\\AddUserToRoleRequest.cs",
+              "RelativeToolTip": "ECommerce.Application\\DTOs\\Auth\\AddUserToRoleRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T15:58:21.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "RevokeToken.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\DTOs\\Auth\\RevokeToken.cs",
+              "RelativeDocumentMoniker": "ECommerce.Application\\DTOs\\Auth\\RevokeToken.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\DTOs\\Auth\\RevokeToken.cs",
+              "RelativeToolTip": "ECommerce.Application\\DTOs\\Auth\\RevokeToken.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T15:58:06.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Infrustructure\\ServiceImplementations\\AuthService.cs",
+              "RelativeDocumentMoniker": "ECommerce.Infrustructure\\ServiceImplementations\\AuthService.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Infrustructure\\ServiceImplementations\\AuthService.cs",
+              "RelativeToolTip": "ECommerce.Infrustructure\\ServiceImplementations\\AuthService.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAYwF0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T18:36:12.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ApplicationUserConfig.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Infrustructure\\Persistance\\Configurations\\ApplicationUserConfig.cs",
+              "RelativeDocumentMoniker": "ECommerce.Infrustructure\\Persistance\\Configurations\\ApplicationUserConfig.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Infrustructure\\Persistance\\Configurations\\ApplicationUserConfig.cs",
+              "RelativeToolTip": "ECommerce.Infrustructure\\Persistance\\Configurations\\ApplicationUserConfig.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAACgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T18:36:01.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Domain\\Entities\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "ECommerce.Domain\\Entities\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Domain\\Entities\\ApplicationUser.cs",
+              "RelativeToolTip": "ECommerce.Domain\\Entities\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T18:35:52.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\ServiceInterfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "ECommerce.Application\\ServiceInterfaces\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\ServiceInterfaces\\IAuthService.cs",
+              "RelativeToolTip": "ECommerce.Application\\ServiceInterfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T18:35:40.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UserRegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\DTOs\\Auth\\UserRegisterDto.cs",
+              "RelativeDocumentMoniker": "ECommerce.Application\\DTOs\\Auth\\UserRegisterDto.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\DTOs\\Auth\\UserRegisterDto.cs",
+              "RelativeToolTip": "ECommerce.Application\\DTOs\\Auth\\UserRegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T18:35:23.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UserLoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\DTOs\\Auth\\UserLoginDto.cs",
+              "RelativeDocumentMoniker": "ECommerce.Application\\DTOs\\Auth\\UserLoginDto.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\DTOs\\Auth\\UserLoginDto.cs",
+              "RelativeToolTip": "ECommerce.Application\\DTOs\\Auth\\UserLoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T18:35:20.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AuthResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\DTOs\\Auth\\AuthResponse.cs",
+              "RelativeDocumentMoniker": "ECommerce.Application\\DTOs\\Auth\\AuthResponse.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\DTOs\\Auth\\AuthResponse.cs",
+              "RelativeToolTip": "ECommerce.Application\\DTOs\\Auth\\AuthResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T18:27:28.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ECommerce.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\ECommerce.Application.csproj",
+              "RelativeDocumentMoniker": "ECommerce.Application\\ECommerce.Application.csproj",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\ECommerce.Application.csproj",
+              "RelativeToolTip": "ECommerce.Application\\ECommerce.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-21T18:01:30.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ECommerce.Api.csproj",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.API\\ECommerce.Api.csproj",
+              "RelativeDocumentMoniker": "ECommerce.API\\ECommerce.Api.csproj",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.API\\ECommerce.Api.csproj",
+              "RelativeToolTip": "ECommerce.API\\ECommerce.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-16T20:56:46.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Infrustructure\\ServiceImplementations\\ProductService.cs",
+              "RelativeDocumentMoniker": "ECommerce.Infrustructure\\ServiceImplementations\\ProductService.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Infrustructure\\ServiceImplementations\\ProductService.cs",
+              "RelativeToolTip": "ECommerce.Infrustructure\\ServiceImplementations\\ProductService.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAADwv5gAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T20:36:39.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.API\\appsettings.json",
+              "RelativeDocumentMoniker": "ECommerce.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.API\\appsettings.json",
+              "RelativeToolTip": "ECommerce.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-15T15:34:58.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Shared\\Exceptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "ECommerce.Shared\\Exceptions\\NotFoundException.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Shared\\Exceptions\\NotFoundException.cs",
+              "RelativeToolTip": "ECommerce.Shared\\Exceptions\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T15:27:11.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ForbiddenException.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Shared\\Exceptions\\ForbiddenException.cs",
+              "RelativeDocumentMoniker": "ECommerce.Shared\\Exceptions\\ForbiddenException.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Shared\\Exceptions\\ForbiddenException.cs",
+              "RelativeToolTip": "ECommerce.Shared\\Exceptions\\ForbiddenException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T15:25:34.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "UnauthorizedException.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Shared\\Exceptions\\UnauthorizedException.cs",
+              "RelativeDocumentMoniker": "ECommerce.Shared\\Exceptions\\UnauthorizedException.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Shared\\Exceptions\\UnauthorizedException.cs",
+              "RelativeToolTip": "ECommerce.Shared\\Exceptions\\UnauthorizedException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T15:25:28.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "BadRequestException.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Shared\\Exceptions\\BadRequestException.cs",
+              "RelativeDocumentMoniker": "ECommerce.Shared\\Exceptions\\BadRequestException.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Shared\\Exceptions\\BadRequestException.cs",
+              "RelativeToolTip": "ECommerce.Shared\\Exceptions\\BadRequestException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T15:22:20.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ProductConfig.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Infrustructure\\Persistance\\Configurations\\ProductConfig.cs",
+              "RelativeDocumentMoniker": "ECommerce.Infrustructure\\Persistance\\Configurations\\ProductConfig.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Infrustructure\\Persistance\\Configurations\\ProductConfig.cs",
+              "RelativeToolTip": "ECommerce.Infrustructure\\Persistance\\Configurations\\ProductConfig.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T16:00:18.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "CreateProductValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\Validators\\Product\\CreateProductValidator.cs",
+              "RelativeDocumentMoniker": "ECommerce.Application\\Validators\\Product\\CreateProductValidator.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\Validators\\Product\\CreateProductValidator.cs",
+              "RelativeToolTip": "ECommerce.Application\\Validators\\Product\\CreateProductValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwDMAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T19:09:12.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "GlobalExceptionHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.API\\Middlewares\\GlobalExceptionHandler.cs",
+              "RelativeDocumentMoniker": "ECommerce.API\\Middlewares\\GlobalExceptionHandler.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.API\\Middlewares\\GlobalExceptionHandler.cs",
+              "RelativeToolTip": "ECommerce.API\\Middlewares\\GlobalExceptionHandler.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwDQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T18:39:27.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FluentValidationFilter.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.API\\Filters\\FluentValidationFilter.cs",
+              "RelativeDocumentMoniker": "ECommerce.API\\Filters\\FluentValidationFilter.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.API\\Filters\\FluentValidationFilter.cs",
+              "RelativeToolTip": "ECommerce.API\\Filters\\FluentValidationFilter.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAqwBMAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T18:31:53.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CartsController.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.API\\Controllers\\V1\\CartsController.cs",
+              "RelativeDocumentMoniker": "ECommerce.API\\Controllers\\V1\\CartsController.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.API\\Controllers\\V1\\CartsController.cs",
+              "RelativeToolTip": "ECommerce.API\\Controllers\\V1\\CartsController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwAwAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T18:15:54.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\RepositoryInterfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "ECommerce.Application\\RepositoryInterfaces\\IRepository.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\RepositoryInterfaces\\IRepository.cs",
+              "RelativeToolTip": "ECommerce.Application\\RepositoryInterfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T21:19:14.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Infrustructure\\RepositoryImplementation\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "ECommerce.Infrustructure\\RepositoryImplementation\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Infrustructure\\RepositoryImplementation\\ProductRepository.cs",
+              "RelativeToolTip": "ECommerce.Infrustructure\\RepositoryImplementation\\ProductRepository.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAgwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T21:17:41.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\RepositoryInterfaces\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "ECommerce.Application\\RepositoryInterfaces\\IUnitOfWork.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\RepositoryInterfaces\\IUnitOfWork.cs",
+              "RelativeToolTip": "ECommerce.Application\\RepositoryInterfaces\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T20:53:52.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Infrustructure\\RepositoryImplementation\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "ECommerce.Infrustructure\\RepositoryImplementation\\UnitOfWork.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Infrustructure\\RepositoryImplementation\\UnitOfWork.cs",
+              "RelativeToolTip": "ECommerce.Infrustructure\\RepositoryImplementation\\UnitOfWork.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAIwC4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T11:37:32.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Infrustructure\\RepositoryImplementation\\Repository.cs",
+              "RelativeDocumentMoniker": "ECommerce.Infrustructure\\RepositoryImplementation\\Repository.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Infrustructure\\RepositoryImplementation\\Repository.cs",
+              "RelativeToolTip": "ECommerce.Infrustructure\\RepositoryImplementation\\Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T11:37:19.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DbSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Infrustructure\\Persistance\\Seeding\\DbSeeder.cs",
+              "RelativeDocumentMoniker": "ECommerce.Infrustructure\\Persistance\\Seeding\\DbSeeder.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Infrustructure\\Persistance\\Seeding\\DbSeeder.cs",
+              "RelativeToolTip": "ECommerce.Infrustructure\\Persistance\\Seeding\\DbSeeder.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T11:23:53.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.API\\Program.cs",
+              "RelativeDocumentMoniker": "ECommerce.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.API\\Program.cs",
+              "RelativeToolTip": "ECommerce.API\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T11:23:16.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\RepositoryInterfaces\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "ECommerce.Application\\RepositoryInterfaces\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\RepositoryInterfaces\\IProductRepository.cs",
+              "RelativeToolTip": "ECommerce.Application\\RepositoryInterfaces\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T21:19:15.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ECommerceDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Infrustructure\\Persistance\\Data\\ECommerceDbContext.cs",
+              "RelativeDocumentMoniker": "ECommerce.Infrustructure\\Persistance\\Data\\ECommerceDbContext.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Infrustructure\\Persistance\\Data\\ECommerceDbContext.cs",
+              "RelativeToolTip": "ECommerce.Infrustructure\\Persistance\\Data\\ECommerceDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T11:23:51.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PaymentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Infrustructure\\RepositoryImplementation\\PaymentRepository.cs",
+              "RelativeDocumentMoniker": "ECommerce.Infrustructure\\RepositoryImplementation\\PaymentRepository.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Infrustructure\\RepositoryImplementation\\PaymentRepository.cs",
+              "RelativeToolTip": "ECommerce.Infrustructure\\RepositoryImplementation\\PaymentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T21:20:19.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AutoMapperProfiles.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\Mappings\\AutoMapperProfiles.cs",
+              "RelativeDocumentMoniker": "ECommerce.Application\\Mappings\\AutoMapperProfiles.cs",
+              "ToolTip": "C:\\Users\\Mahmoud Ragab\\Desktop\\ECommerce Web Api\\ECommerce.Application\\Mappings\\AutoMapperProfiles.cs",
+              "RelativeToolTip": "ECommerce.Application\\Mappings\\AutoMapperProfiles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T11:23:29.49Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+C:\Users\Mahmoud Ragab\Desktop\TestApiSolution\Shop.Shared\bin\Debug\net8.0\ECommerce.Shared.deps.json
+C:\Users\Mahmoud Ragab\Desktop\TestApiSolution\Shop.Shared\bin\Debug\net8.0\ECommerce.Shared.dll
+C:\Users\Mahmoud Ragab\Desktop\TestApiSolution\Shop.Shared\bin\Debug\net8.0\ECommerce.Shared.pdb
+C:\Users\Mahmoud Ragab\Desktop\TestApiSolution\Shop.Shared\obj\Debug\net8.0\ECommerce.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mahmoud Ragab\Desktop\TestApiSolution\Shop.Shared\obj\Debug\net8.0\ECommerce.Shared.AssemblyInfoInputs.cache
+C:\Users\Mahmoud Ragab\Desktop\TestApiSolution\Shop.Shared\obj\Debug\net8.0\ECommerce.Shared.AssemblyInfo.cs
+C:\Users\Mahmoud Ragab\Desktop\TestApiSolution\Shop.Shared\obj\Debug\net8.0\ECommerce.Shared.csproj.CoreCompileInputs.cache
+C:\Users\Mahmoud Ragab\Desktop\TestApiSolution\Shop.Shared\obj\Debug\net8.0\ECommerce.Shared.dll
+C:\Users\Mahmoud Ragab\Desktop\TestApiSolution\Shop.Shared\obj\Debug\net8.0\refint\ECommerce.Shared.dll
+C:\Users\Mahmoud Ragab\Desktop\TestApiSolution\Shop.Shared\obj\Debug\net8.0\ECommerce.Shared.pdb
+C:\Users\Mahmoud Ragab\Desktop\TestApiSolution\Shop.Shared\obj\Debug\net8.0\ref\ECommerce.Shared.dll
+C:\Users\Mahmoud Ragab\Desktop\ECommerce Web Api\ECommerce.Shared\bin\Debug\net8.0\ECommerce.Shared.deps.json
+C:\Users\Mahmoud Ragab\Desktop\ECommerce Web Api\ECommerce.Shared\bin\Debug\net8.0\ECommerce.Shared.dll
+C:\Users\Mahmoud Ragab\Desktop\ECommerce Web Api\ECommerce.Shared\bin\Debug\net8.0\ECommerce.Shared.pdb
+C:\Users\Mahmoud Ragab\Desktop\ECommerce Web Api\ECommerce.Shared\obj\Debug\net8.0\ECommerce.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mahmoud Ragab\Desktop\ECommerce Web Api\ECommerce.Shared\obj\Debug\net8.0\ECommerce.Shared.AssemblyInfoInputs.cache
+C:\Users\Mahmoud Ragab\Desktop\ECommerce Web Api\ECommerce.Shared\obj\Debug\net8.0\ECommerce.Shared.AssemblyInfo.cs
+C:\Users\Mahmoud Ragab\Desktop\ECommerce Web Api\ECommerce.Shared\obj\Debug\net8.0\ECommerce.Shared.csproj.CoreCompileInputs.cache
+C:\Users\Mahmoud Ragab\Desktop\ECommerce Web Api\ECommerce.Shared\obj\Debug\net8.0\ECommerce.Shared.dll
+C:\Users\Mahmoud Ragab\Desktop\ECommerce Web Api\ECommerce.Shared\obj\Debug\net8.0\refint\ECommerce.Shared.dll
+C:\Users\Mahmoud Ragab\Desktop\ECommerce Web Api\ECommerce.Shared\obj\Debug\net8.0\ECommerce.Shared.pdb
+C:\Users\Mahmoud Ragab\Desktop\ECommerce Web Api\ECommerce.Shared\obj\Debug\net8.0\ref\ECommerce.Shared.dll

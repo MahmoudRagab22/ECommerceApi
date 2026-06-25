@@ -1,0 +1,11 @@
+C:\Users\Mahmoud Ragab\source\Asp.Net Core\Testing\TestApiSolution\Shop.Shared\bin\Debug\net8.0\Shop.Shared.deps.json
+C:\Users\Mahmoud Ragab\source\Asp.Net Core\Testing\TestApiSolution\Shop.Shared\bin\Debug\net8.0\Shop.Shared.dll
+C:\Users\Mahmoud Ragab\source\Asp.Net Core\Testing\TestApiSolution\Shop.Shared\bin\Debug\net8.0\Shop.Shared.pdb
+C:\Users\Mahmoud Ragab\source\Asp.Net Core\Testing\TestApiSolution\Shop.Shared\obj\Debug\net8.0\Shop.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mahmoud Ragab\source\Asp.Net Core\Testing\TestApiSolution\Shop.Shared\obj\Debug\net8.0\Shop.Shared.AssemblyInfoInputs.cache
+C:\Users\Mahmoud Ragab\source\Asp.Net Core\Testing\TestApiSolution\Shop.Shared\obj\Debug\net8.0\Shop.Shared.AssemblyInfo.cs
+C:\Users\Mahmoud Ragab\source\Asp.Net Core\Testing\TestApiSolution\Shop.Shared\obj\Debug\net8.0\Shop.Shared.csproj.CoreCompileInputs.cache
+C:\Users\Mahmoud Ragab\source\Asp.Net Core\Testing\TestApiSolution\Shop.Shared\obj\Debug\net8.0\Shop.Shared.dll
+C:\Users\Mahmoud Ragab\source\Asp.Net Core\Testing\TestApiSolution\Shop.Shared\obj\Debug\net8.0\refint\Shop.Shared.dll
+C:\Users\Mahmoud Ragab\source\Asp.Net Core\Testing\TestApiSolution\Shop.Shared\obj\Debug\net8.0\Shop.Shared.pdb
+C:\Users\Mahmoud Ragab\source\Asp.Net Core\Testing\TestApiSolution\Shop.Shared\obj\Debug\net8.0\ref\Shop.Shared.dll

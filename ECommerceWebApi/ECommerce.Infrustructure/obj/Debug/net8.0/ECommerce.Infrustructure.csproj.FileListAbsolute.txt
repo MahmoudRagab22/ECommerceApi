@@ -1,0 +1,42 @@
+C:\Users\Mahmoud Ragab\Desktop\TestApiSolution\Shop.Infrustructure\bin\Debug\net8.0\ECommerce.Infrustructure.deps.json
+C:\Users\Mahmoud Ragab\Desktop\TestApiSolution\Shop.Infrustructure\bin\Debug\net8.0\ECommerce.Infrustructure.runtimeconfig.json
+C:\Users\Mahmoud Ragab\Desktop\TestApiSolution\Shop.Infrustructure\bin\Debug\net8.0\ECommerce.Infrustructure.dll
+C:\Users\Mahmoud Ragab\Desktop\TestApiSolution\Shop.Infrustructure\bin\Debug\net8.0\ECommerce.Infrustructure.pdb
+C:\Users\Mahmoud Ragab\Desktop\TestApiSolution\Shop.Infrustructure\bin\Debug\net8.0\ECommerce.Application.dll
+C:\Users\Mahmoud Ragab\Desktop\TestApiSolution\Shop.Infrustructure\bin\Debug\net8.0\ECommerce.Domain.dll
+C:\Users\Mahmoud Ragab\Desktop\TestApiSolution\Shop.Infrustructure\bin\Debug\net8.0\ECommerce.Shared.dll
+C:\Users\Mahmoud Ragab\Desktop\TestApiSolution\Shop.Infrustructure\bin\Debug\net8.0\ECommerce.Application.pdb
+C:\Users\Mahmoud Ragab\Desktop\TestApiSolution\Shop.Infrustructure\bin\Debug\net8.0\ECommerce.Domain.pdb
+C:\Users\Mahmoud Ragab\Desktop\TestApiSolution\Shop.Infrustructure\bin\Debug\net8.0\ECommerce.Shared.pdb
+C:\Users\Mahmoud Ragab\Desktop\TestApiSolution\Shop.Infrustructure\obj\Debug\net8.0\ECommerce.Infrustructure.csproj.AssemblyReference.cache
+C:\Users\Mahmoud Ragab\Desktop\TestApiSolution\Shop.Infrustructure\obj\Debug\net8.0\ECommerce.Infrustructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mahmoud Ragab\Desktop\TestApiSolution\Shop.Infrustructure\obj\Debug\net8.0\ECommerce.Infrustructure.AssemblyInfoInputs.cache
+C:\Users\Mahmoud Ragab\Desktop\TestApiSolution\Shop.Infrustructure\obj\Debug\net8.0\ECommerce.Infrustructure.AssemblyInfo.cs
+C:\Users\Mahmoud Ragab\Desktop\TestApiSolution\Shop.Infrustructure\obj\Debug\net8.0\ECommerce.Infrustructure.csproj.CoreCompileInputs.cache
+C:\Users\Mahmoud Ragab\Desktop\TestApiSolution\Shop.Infrustructure\obj\Debug\net8.0\ECommerc.3AB1B883.Up2Date
+C:\Users\Mahmoud Ragab\Desktop\TestApiSolution\Shop.Infrustructure\obj\Debug\net8.0\ECommerce.Infrustructure.dll
+C:\Users\Mahmoud Ragab\Desktop\TestApiSolution\Shop.Infrustructure\obj\Debug\net8.0\refint\ECommerce.Infrustructure.dll
+C:\Users\Mahmoud Ragab\Desktop\TestApiSolution\Shop.Infrustructure\obj\Debug\net8.0\ECommerce.Infrustructure.pdb
+C:\Users\Mahmoud Ragab\Desktop\TestApiSolution\Shop.Infrustructure\obj\Debug\net8.0\ECommerce.Infrustructure.genruntimeconfig.cache
+C:\Users\Mahmoud Ragab\Desktop\TestApiSolution\Shop.Infrustructure\obj\Debug\net8.0\ref\ECommerce.Infrustructure.dll
+C:\Users\Mahmoud Ragab\Desktop\ECommerce Web Api\ECommerce.Infrustructure\bin\Debug\net8.0\ECommerce.Infrustructure.deps.json
+C:\Users\Mahmoud Ragab\Desktop\ECommerce Web Api\ECommerce.Infrustructure\bin\Debug\net8.0\ECommerce.Infrustructure.runtimeconfig.json
+C:\Users\Mahmoud Ragab\Desktop\ECommerce Web Api\ECommerce.Infrustructure\bin\Debug\net8.0\ECommerce.Infrustructure.dll
+C:\Users\Mahmoud Ragab\Desktop\ECommerce Web Api\ECommerce.Infrustructure\bin\Debug\net8.0\ECommerce.Infrustructure.pdb
+C:\Users\Mahmoud Ragab\Desktop\ECommerce Web Api\ECommerce.Infrustructure\bin\Debug\net8.0\ECommerce.Application.dll
+C:\Users\Mahmoud Ragab\Desktop\ECommerce Web Api\ECommerce.Infrustructure\bin\Debug\net8.0\ECommerce.Domain.dll
+C:\Users\Mahmoud Ragab\Desktop\ECommerce Web Api\ECommerce.Infrustructure\bin\Debug\net8.0\ECommerce.Shared.dll
+C:\Users\Mahmoud Ragab\Desktop\ECommerce Web Api\ECommerce.Infrustructure\bin\Debug\net8.0\ECommerce.Application.pdb
+C:\Users\Mahmoud Ragab\Desktop\ECommerce Web Api\ECommerce.Infrustructure\bin\Debug\net8.0\ECommerce.Domain.pdb
+C:\Users\Mahmoud Ragab\Desktop\ECommerce Web Api\ECommerce.Infrustructure\bin\Debug\net8.0\ECommerce.Shared.pdb
+C:\Users\Mahmoud Ragab\Desktop\ECommerce Web Api\ECommerce.Infrustructure\obj\Debug\net8.0\ECommerce.Infrustructure.csproj.AssemblyReference.cache
+C:\Users\Mahmoud Ragab\Desktop\ECommerce Web Api\ECommerce.Infrustructure\obj\Debug\net8.0\ECommerce.Infrustructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mahmoud Ragab\Desktop\ECommerce Web Api\ECommerce.Infrustructure\obj\Debug\net8.0\ECommerce.Infrustructure.AssemblyInfoInputs.cache
+C:\Users\Mahmoud Ragab\Desktop\ECommerce Web Api\ECommerce.Infrustructure\obj\Debug\net8.0\ECommerce.Infrustructure.AssemblyInfo.cs
+C:\Users\Mahmoud Ragab\Desktop\ECommerce Web Api\ECommerce.Infrustructure\obj\Debug\net8.0\ECommerce.Infrustructure.csproj.CoreCompileInputs.cache
+C:\Users\Mahmoud Ragab\Desktop\ECommerce Web Api\ECommerce.Infrustructure\obj\Debug\net8.0\ECommerc.3AB1B883.Up2Date
+C:\Users\Mahmoud Ragab\Desktop\ECommerce Web Api\ECommerce.Infrustructure\obj\Debug\net8.0\ECommerce.Infrustructure.dll
+C:\Users\Mahmoud Ragab\Desktop\ECommerce Web Api\ECommerce.Infrustructure\obj\Debug\net8.0\refint\ECommerce.Infrustructure.dll
+C:\Users\Mahmoud Ragab\Desktop\ECommerce Web Api\ECommerce.Infrustructure\obj\Debug\net8.0\ECommerce.Infrustructure.pdb
+C:\Users\Mahmoud Ragab\Desktop\ECommerce Web Api\ECommerce.Infrustructure\obj\Debug\net8.0\ECommerce.Infrustructure.genruntimeconfig.cache
+C:\Users\Mahmoud Ragab\Desktop\ECommerce Web Api\ECommerce.Infrustructure\obj\Debug\net8.0\ref\ECommerce.Infrustructure.dll

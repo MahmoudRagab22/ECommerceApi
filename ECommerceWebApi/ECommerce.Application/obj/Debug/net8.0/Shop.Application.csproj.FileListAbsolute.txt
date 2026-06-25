@@ -1,0 +1,17 @@
+C:\Users\Mahmoud Ragab\source\Asp.Net Core\Testing\TestApiSolution\Shop.Application\bin\Debug\net8.0\Shop.Application.deps.json
+C:\Users\Mahmoud Ragab\source\Asp.Net Core\Testing\TestApiSolution\Shop.Application\bin\Debug\net8.0\Shop.Application.dll
+C:\Users\Mahmoud Ragab\source\Asp.Net Core\Testing\TestApiSolution\Shop.Application\bin\Debug\net8.0\Shop.Application.pdb
+C:\Users\Mahmoud Ragab\source\Asp.Net Core\Testing\TestApiSolution\Shop.Application\bin\Debug\net8.0\Shop.Domain.dll
+C:\Users\Mahmoud Ragab\source\Asp.Net Core\Testing\TestApiSolution\Shop.Application\bin\Debug\net8.0\Shop.Shared.dll
+C:\Users\Mahmoud Ragab\source\Asp.Net Core\Testing\TestApiSolution\Shop.Application\bin\Debug\net8.0\Shop.Domain.pdb
+C:\Users\Mahmoud Ragab\source\Asp.Net Core\Testing\TestApiSolution\Shop.Application\bin\Debug\net8.0\Shop.Shared.pdb
+C:\Users\Mahmoud Ragab\source\Asp.Net Core\Testing\TestApiSolution\Shop.Application\obj\Debug\net8.0\Shop.Application.csproj.AssemblyReference.cache
+C:\Users\Mahmoud Ragab\source\Asp.Net Core\Testing\TestApiSolution\Shop.Application\obj\Debug\net8.0\Shop.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mahmoud Ragab\source\Asp.Net Core\Testing\TestApiSolution\Shop.Application\obj\Debug\net8.0\Shop.Application.AssemblyInfoInputs.cache
+C:\Users\Mahmoud Ragab\source\Asp.Net Core\Testing\TestApiSolution\Shop.Application\obj\Debug\net8.0\Shop.Application.AssemblyInfo.cs
+C:\Users\Mahmoud Ragab\source\Asp.Net Core\Testing\TestApiSolution\Shop.Application\obj\Debug\net8.0\Shop.Application.csproj.CoreCompileInputs.cache
+C:\Users\Mahmoud Ragab\source\Asp.Net Core\Testing\TestApiSolution\Shop.Application\obj\Debug\net8.0\Shop.App.3200E812.Up2Date
+C:\Users\Mahmoud Ragab\source\Asp.Net Core\Testing\TestApiSolution\Shop.Application\obj\Debug\net8.0\Shop.Application.dll
+C:\Users\Mahmoud Ragab\source\Asp.Net Core\Testing\TestApiSolution\Shop.Application\obj\Debug\net8.0\refint\Shop.Application.dll
+C:\Users\Mahmoud Ragab\source\Asp.Net Core\Testing\TestApiSolution\Shop.Application\obj\Debug\net8.0\Shop.Application.pdb
+C:\Users\Mahmoud Ragab\source\Asp.Net Core\Testing\TestApiSolution\Shop.Application\obj\Debug\net8.0\ref\Shop.Application.dll
